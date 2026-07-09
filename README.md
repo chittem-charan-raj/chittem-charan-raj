@@ -22,8 +22,6 @@
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=chittem-charan-raj&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/chittem-charan-raj?style=for-the-badge&color=8A63D2&label=FOLLOWERS&logo=github"/>
-<img src="https://img.shields.io/github/stars/chittem-charan-raj?style=for-the-badge&color=7C3AED&label=STARS"/>
 
 </div>
 
@@ -236,38 +234,6 @@ Interactive web app comparing CPU scheduling algorithms with visual performance 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chittem-charan-raj&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9" width="48%"/>
 
 </div>
-
----
-
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=chittem-charan-raj&theme=juicyfresh&no-frame=true&no-bg=true&row=1&column=6" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=chittem-charan-raj&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=8A63D2&point=ffffff" width="100%"/>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/chittem-charan-raj/chittem-charan-raj/output/github-contribution-grid-snake.svg" width="100%"/>
-
-</div>
-
-> ⚠️ This one needs a one-time setup: add the [Platane/snk](https://github.com/Platane/snk) GitHub Action to this repo so it auto-generates that SVG. Ask me for the workflow file if you want it — it won't render until that's set up.
 
 ---
 
